@@ -38,7 +38,7 @@ ffmpeg -i challenge.mp4 -lavfi showspectrumpic=s=1600x800 spectrogram.png
 
 ## 2. Walking the MP4 atom structure (the key step)
 
-An MP4 file is a sequence of **atoms** (boxes). Each atom starts with a 4-byte big-endian size and a 4-byte type. [`scripts/mp4_atoms.py`](scripts/mp4_atoms.py) lists them:
+An MP4 file is a sequence of **atoms** (boxes). Each atom starts with a 4-byte big-endian size and a 4-byte type. [`mp4_atoms.py`](mp4_atoms.py) lists them:
 
 ```text
     offset  type          size
