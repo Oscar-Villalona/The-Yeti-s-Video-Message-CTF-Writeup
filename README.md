@@ -115,7 +115,7 @@ Map transcribed from the ANSI output (`#` wall, `T` tile, `@` player):
 
 ## 6. Solving the puzzle with BFS
 
-[`scripts/solve_sokoban.py`](scripts/solve_sokoban.py) runs a breadth-first search over (player position, crate positions). It stops when all four crates are on the tile row in the order A < B < C < D.
+[`solve_sokoban.py`](solve_sokoban.py) runs a breadth-first search over (player position, crate positions). It stops when all four crates are on the tile row in the order A < B < C < D.
 
 ```text
 states explored: 14567280
@@ -126,7 +126,7 @@ Only **one** final arrangement is valid, so the flag is unique.
 
 ## 7. Feeding the solution to the game
 
-The game reads raw keystrokes from a TTY, so [`scripts/play.py`](scripts/play.py) drives it through a pseudo-terminal and renders the final screen with `pyte`.
+The game reads raw keystrokes from a TTY, so [`play.py`](play.py) drives it through a pseudo-terminal and renders the final screen with `pyte`.
 
 ```bash
 pip install pyte
